@@ -1,3 +1,7 @@
-/.venv
-/AAA
-/tg_bot
+
+__pycache__/
+*.pyc
+venv/
+.env
+.vscode/
+*.sqlite3
